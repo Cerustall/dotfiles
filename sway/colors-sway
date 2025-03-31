@@ -1,0 +1,21 @@
+set $wallpaper /home/edward/.config/assets/atoms-wallpaper.png
+
+set $background #181818
+set $foreground #c5c5c5
+
+set $color0 #181818
+set $color1 #A5902B
+set $color2 #B7BB26
+set $color3 #FE8019
+set $color4 #CF9F2E
+set $color5 #FABD2F
+set $color6 #A68B4C
+set $color7 #c5c5c5
+set $color8 #725d5d
+set $color9 #A5902B
+set $color10 #B7BB26
+set $color11 #FE8019
+set $color12 #CF9F2E
+set $color13 #FABD2F
+set $color14 #A68B4C
+set $color15 #c5c5c5
