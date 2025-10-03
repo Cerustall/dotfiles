@@ -55,6 +55,7 @@
 
         servers = {
           ts_ls.enable = true;
+	  hls.enable = true;
 
           lua_ls = {
             enable = true;

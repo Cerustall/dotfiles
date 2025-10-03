@@ -21,7 +21,8 @@
     settings = {
       # Bindings
       "$mod" = "SUPER";
-      "$screen" = "eDP-1";
+      "$internalScreen" = "eDP-1";
+      "$externalScreen" = "HDMI-A-1";
       "$term" = "kitty";
       "$files" = "yazi";
       "$locker" = "hyprlock";
@@ -29,7 +30,7 @@
       "$browser" = "firefox";
       "$music" = "spotify";
       "$messenger" = "discord";
-      "$screenshot" = ''IMG=/home/edward/Screenshots/$(date +%Y-%m-%d_%H-%m-%s).png && grim -g "$(slurp)" $IMG && wl-copy < $IMG'';
+      "$screenshot" = ''IMG=/home/edward/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%m-%s).png && grim -g "$(slurp)" $IMG && wl-copy < $IMG'';
       "$menu" = "hyprpanel toggleWindow dashboardmenu";
       
       # On startup
@@ -42,7 +43,8 @@
       
       # Screen(s)
       monitor = [
-        "$screen, 1920x1080@60, 0x0, 1"
+        "$internalScreen, 1920x1080@60, 0x0, 1"
+	"$externalScreen, 1920x1080@144, -1920x0, 1"
       ];
 
       # Default apps for workspaces

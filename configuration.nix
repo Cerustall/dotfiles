@@ -10,6 +10,8 @@
       ./hardware-configuration.nix
     ];
 
+  programs.nix-ld.enable = true;
+
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -137,4 +139,14 @@
   networking.firewall.checkReversePath = false;
 
   nix.settings.experimental-features = ["nix-command" "flakes"];
+
+
+   hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      # For modern Intel CPU's
+      intel-media-driver # Enable Hardware Acceleration
+      vpl-gpu-rt # Enable QSV
+    ];
+  };
 }
